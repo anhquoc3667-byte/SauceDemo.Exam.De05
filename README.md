@@ -2,7 +2,6 @@
 
 [![Automated Tests CI](https://github.com/anhquoc3667-byte/SauceDemo.Exam.De05/actions/workflows/tests.yml/badge.svg)](https://github.com/anhquoc3667-byte/SauceDemo.Exam.De05/actions/workflows/tests.yml)
 
-> **Lưu ý khi nộp bài:** Sau khi push dự án lên GitHub Public, hãy thay `anhquoc3667-byte/SauceDemo.Exam.De05` ở dòng badge phía trên bằng tên tài khoản/tổ chức và tên repository thật của nhóm.
 
 ---
 
