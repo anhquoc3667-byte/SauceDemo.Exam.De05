@@ -1,8 +1,8 @@
 # SauceDemo.Exam.De05 — Đề 05: Kiểm thử Luồng Thanh toán E2E Hoàn chỉnh (Checkout Happy Path)
 
-[![Automated Tests CI](https://github.com/OWNER/REPO/actions/workflows/tests.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/tests.yml)
+[![Automated Tests CI](https://github.com/anhquoc3667-byte/SauceDemo.Exam.De05/actions/workflows/tests.yml/badge.svg)](https://github.com/anhquoc3667-byte/SauceDemo.Exam.De05/actions/workflows/tests.yml)
 
-> **Lưu ý khi nộp bài:** Sau khi push dự án lên GitHub Public, hãy thay `OWNER/REPO` ở dòng badge phía trên bằng tên tài khoản/tổ chức và tên repository thật của nhóm.
+> **Lưu ý khi nộp bài:** Sau khi push dự án lên GitHub Public, hãy thay `anhquoc3667-byte/SauceDemo.Exam.De05` ở dòng badge phía trên bằng tên tài khoản/tổ chức và tên repository thật của nhóm.
 
 ---
 
