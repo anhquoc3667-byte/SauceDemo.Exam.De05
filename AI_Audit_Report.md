@@ -1,7 +1,7 @@
 # BÁO CÁO THẨM ĐỊNH AI (Câu 5 / Y7) — ĐỀ 05: Kiểm thử Luồng Thanh toán E2E Hoàn chỉnh (Checkout Happy Path)
 
-- **Nhóm:** `[Điền tên nhóm]`
-- **Thành viên phụ trách chính (M4):** `[Điền Họ tên & MSSV]`
+- **Nhóm:** Nhóm Đề 05 — Nguyễn Hoàng Quốc Anh (`TB02232`), Lê Quốc Bảo (`TB02213`), Mai Anh Tuấn (`TB02350`), Bùi Kiến Quốc (`TB02343`)
+- **Thành viên phụ trách chính (M4):** Bùi Kiến Quốc (`TB02343`)
 - **Hệ thống kiểm thử thực tế:** `https://www.saucedemo.com/`
 - **Nguyên tắc:** *AI soạn, người duyệt — mọi locator, thông điệp và assertion đều đã được đối chiếu trực tiếp trên trang thật `https://www.saucedemo.com/` và chạy thật bằng Selenium + Chrome Headless.*
 
