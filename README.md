@@ -1,8 +1,7 @@
 # SauceDemo.Exam.De05 — Đề 05: Kiểm thử Luồng Thanh toán E2E Hoàn chỉnh (Checkout Happy Path)
 
-[![Automated Tests CI](https://github.com/OWNER/REPO/actions/workflows/tests.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/tests.yml)
+[![Automated Tests CI](https://github.com/anhquoc3667-byte/SauceDemo.Exam.De05/actions/workflows/tests.yml/badge.svg)](https://github.com/anhquoc3667-byte/SauceDemo.Exam.De05/actions/workflows/tests.yml)
 
-> **Lưu ý khi nộp bài:** Sau khi push dự án lên GitHub Public, hãy thay `OWNER/REPO` ở dòng badge phía trên bằng tên tài khoản/tổ chức và tên repository thật của nhóm.
 
 ---
 
@@ -15,10 +14,10 @@
 ### Danh sách thành viên nhóm (4 người)
 | Vai trò | Họ và tên | MSSV | Nhánh Git | Phần việc chính |
 |---|---|---|---|---|
-| Thành viên 1 (Architect / POM) | `[Điền tên TV1]` | `[MSSV]` | `feat/member1-pom` | Thiết kế `BasePage` và các lớp Page Object (`Login`, `Inventory`, `Cart`, `CheckoutStepOne`, `CheckoutStepTwo`, `CheckoutComplete`) |
-| Thành viên 2 (Automation & Explicit Wait) | `[Điền tên TV2]` | `[MSSV]` | `feat/member2-e2e-wait` | Tái cấu trúc `LegacyCheckoutE2ETests.cs`, xóa toàn bộ `Thread.Sleep`, xác minh URL/badge/Back Home |
-| Thành viên 3 (Data-Driven, Parallel & Report) | `[Điền tên TV3]` | `[MSSV]` | `feat/member3-data-parallel` | `appsettings.json`, `TestSettings.cs`, 6 bộ dữ liệu JSON, `BaseTest.cs` (parallel, logging, chụp ảnh lỗi, `.trx`) |
-| Thành viên 4 (AI Audit, Git PR, CI/CD & Docs) | `[Điền tên TV4]` | `[MSSV]` | `feat/member4-ai-ci-docs` | Sửa `AI_Generated_Draft.cs`, hoàn thiện `AI_Audit_Report.md`, `tests.yml`, `README.md` |
+| Thành viên 1 (Architect / POM) | Nguyễn Hoàng Quốc Anh | `TB02232` | `feat/member1-pom` | Thiết kế `BasePage` và các lớp Page Object (`Login`, `Inventory`, `Cart`, `CheckoutStepOne`, `CheckoutStepTwo`, `CheckoutComplete`) |
+| Thành viên 2 (Automation & Explicit Wait) | Lê Quốc Bảo | `TB02213` | `feat/member2-e2e-wait` | Tái cấu trúc `LegacyCheckoutE2ETests.cs`, xóa toàn bộ `Thread.Sleep`, xác minh URL/badge/Back Home |
+| Thành viên 3 (Data-Driven, Parallel & Report) | Mai Anh Tuấn | `TB02350` | `feat/member3-data-parallel` | `appsettings.json`, `TestSettings.cs`, 6 bộ dữ liệu JSON, `BaseTest.cs` (parallel, logging, chụp ảnh lỗi, `.trx`) |
+| Thành viên 4 (AI Audit, Git PR, CI/CD & Docs) | Bùi Kiến Quốc | `TB02343` | `feat/member4-ai-ci-docs` | Sửa `AI_Generated_Draft.cs`, hoàn thiện `AI_Audit_Report.md`, `tests.yml`, `README.md` |
 
 ---
 
